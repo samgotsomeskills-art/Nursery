@@ -1,0 +1,151 @@
+body{
+  background-color:aliceblue;
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 255, 255);
+
+  display: grid;
+  grid-template-rows: auto 1fr auto  ;
+}
+
+.topnav {
+  height: 70px;
+  padding: 0 40px;
+  z-index: 1000;  
+  background-color: #333;
+  display:flex;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  display: flex;
+  align-items: center;
+}
+
+.topnav a{
+  color: #f2f2f2;
+  text-align: center;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.topnav a:hover{
+  background-color:#ddd;
+  color:black;
+}
+
+.logo {
+  height: 50px;
+  margin-left: auto;
+  margin-right: 90px;
+
+  cursor: pointer;
+}
+
+.container{
+  background-color: rgb(68, 167, 86);
+  text-align: center;
+  margin-top: 17px;
+  display:flex;
+  justify-content: center;
+  font-size: 10px;
+  height: 80px;
+  padding:0px;
+  flex-direction: column;
+}
+
+.container h1{
+  margin-bottom: 5px;
+}
+
+.container h3{
+  margin-top: 5px;
+}
+
+main{
+  margin-top: 70px;
+  height: auto;
+}
+
+.cards {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: 0.3s;
+  color: #333;
+  text-align: center;
+}
+.card-content {
+  flex-grow: 1;
+}
+.card-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.cards p {
+  height: 80px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+
+.cards:hover{
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+  padding: 2px 16px;
+}
+
+.btn {
+  margin-top: auto;
+  padding: 8px;
+  background: #2e7d32;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  display: block;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: rgb(26, 88, 30);
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #333;
+  padding-top:  10px;
+}
+
+footer a{
+  color: #f2f2f2;
+  text-align: center;
+  padding: 10px 12px;
+  padding-top: 5px;
+  margin-top: 5px;
+  text-decoration: none;
+  font-size: 13px;
+}
+.foot-top a:hover {
+  text-decoration: underline; 
+}
+
+.foot-bottom p{
+  margin: 10px;
+  font-size: 12px;
+  text-decoration: none;
+}
